@@ -1,3 +1,2 @@
 Welcome to the TSBS wiki!
-Well, I don't know what I should write here. I just want to test out how the github wiki works.
-Thanks *runs ~
+This wiki is mainly aimed to tell you how to use TSBS for your VXA game project. At least, I wish to. There're limited pages at this moment due to lack of time. But I'm sure I will update once I get a chance. Stay tune
