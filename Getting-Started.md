@@ -1,6 +1,11 @@
 This page will tell you how to get started to use TSBS for your RPG Maker VX Ace project. As some people said, my battle system is somewhat confusing to get started in. So, I decided to make this wiki to make it easier. Well, here you go...!
 
-## 1. Installation
+**Contents**
+- [Installations](https://github.com/theoallen/TSBS/wiki/Getting-Started#1-installation)
+- [Spriteset Rules](https://github.com/theoallen/TSBS/wiki/Getting-Started#2-spriteset-rules)
+- [Default Sequences](https://github.com/theoallen/TSBS/wiki/Getting-Started#3-default-sequences)
+
+## 1. Installations
 I assumed that you create blank project. Then put my TSBS script in these order. Just like what I've written in Readme file. Below material but above main. If you plan to use YEA Battle Engine. Put these below it.
 - [Basic Modules v1.5b](https://github.com/theoallen/TSBS/blob/master/Basic%20Modules%20v1.5b.rb)
 - [Instructions (English)](https://github.com/theoallen/TSBS/blob/master/Instructions%20(English).rb) OR [Instruction (Indonesian)](https://github.com/theoallen/TSBS/blob/master/Instructions%20(Indonesian).rb)
