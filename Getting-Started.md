@@ -49,7 +49,7 @@ And here are spriteset for Eric. (Don't get bothered by the battler graphics. It
 Same goes to other actors. The battler name should follow the actor name ended with number. 
 
 ## 3. Default Sequences
-### Default key Sequence
+### 3.1 Default key Sequence
 
 After imported the battler graphics, the last part is to define the default action sequence. They are idle, hurt, evade, and such. Look at [Config - 2](https://github.com/theoallen/TSBS/blob/master/Config%202%20-%20Sequence%20(English).rb) at the second part. There are default sequences. 
 
@@ -57,7 +57,7 @@ After imported the battler graphics, the last part is to define the default acti
 
 What is that mean? `Default_Idle` store the "key sequence" for idle animation. So, the default idle animation for all actors by default is the one you just set it up. `Default_Critical` store the key sequence if actor is on critical condition (default value is having 25% of MHP in [Config - 1](https://github.com/theoallen/TSBS/blob/master/Config%201%20-%20General%20(English).rb)). And for the rest is self explanatory I think. You have to fill all the default sequences except `Default_Intro`. It's optional.
 
-### Setting up basic sequence
+### 3.2 Setting up basic sequence
 
 So, what is the connection between "key sequence" and the animation / action sequence itself? Take a look at [Config - 2](https://github.com/theoallen/TSBS/blob/master/Config%202%20-%20Sequence%20(English).rb), at the bottom.
 
