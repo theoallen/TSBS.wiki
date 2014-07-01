@@ -5,3 +5,4 @@ Also, since my first language isn't English. I apologize in advance if there's a
 
 Wiki pages
 - [Getting Started](https://github.com/theoallen/TSBS/wiki/Getting-Started)
+- [Getting Started (Portuguese)](https://github.com/theoallen/TSBS/wiki/Getting-Started-(Portuguese))
