@@ -41,7 +41,7 @@ The spriteset graphics need to be placed inside Graphics/Battler.
 
 ### 2.2 Sprite Naming
 
-Like what I have said in [Instructions](https://github.com/theoallen/TSBS/blob/master/Instructions%20(English).rb). The sprite file name must begin with battler's name (actor / enemy) and ended with number. The format is `actorname_number.png`. For example `Eric_1.png`. The purpose of the number is for pose sequence (explained in other page. P.S: Not created yet). You will understand if you ever use Tankentai VX version.
+Like what I have said in [Instructions](https://github.com/theoallen/TSBS/blob/master/Instructions%20(English).rb). The sprite file name must begin with battler's name (actor / enemy) and ended with number. The format is `actorname_number.png`. For example `Eric_1.png`. The purpose of the number is for pose sequence. You will understand if you ever use Tankentai VX version.
 
 Let me explain to you by images. This is Eric from database. The actor name is 'Eric' as you have noticed
 
