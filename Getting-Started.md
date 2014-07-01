@@ -116,4 +116,6 @@ Here is the explanation
 
 Once it's done. Then the very basic setup is finished. You could see the your battler is animated in battle test :smile: 
 
-![Battle Preview](https://dl.dropboxusercontent.com/u/41797508/tsbswiki/start11.jpg)
+![Battle Preview](https://dl.dropboxusercontent.com/u/41797508/tesgif.gif)
+
+Sorry for the frameskip. I just recorded the gif in wrong way. And I'm too lazy to fix the frame xD
