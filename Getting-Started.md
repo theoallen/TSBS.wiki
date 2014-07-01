@@ -18,7 +18,7 @@ If you plan to use any HUD scripts, I recommend you to put my scripts below the 
 Then the first step has done.
 
 ## 2. Spriteset Rules
-**2.1 Sprite Dimension**
+### 2.1 Sprite Dimension
 
 After finish installed my script in script editor. It's not done yet. You need to prepare the spritesets for your actors. First, you need to decide what kind of dimension of spriteset would be. For this tutorial, I took kaduki characterset as the sample. Go to [Config - 1](https://github.com/theoallen/TSBS/blob/master/Config%201%20-%20General%20(English).rb). Look at the MaxRow and MaxCol
 
@@ -34,7 +34,7 @@ The spriteset graphics need to be placed inside Graphics/Battler.
 
 ![Battler](https://dl.dropboxusercontent.com/u/41797508/tsbswiki/start02.jpg)
 
-**2.2 Sprite Naming**
+### 2.2 Sprite Naming
 
 Like what I have said in [Instructions](https://github.com/theoallen/TSBS/blob/master/Instructions%20(English).rb). The sprite file name must begin with battler's name (actor / enemy) and ended with number. The format is `actorname_number.png`. For example `Eric_1.png`. The purpose of the number is for pose sequence (explained in other page. P.S: Not created yet). You will understand if you ever use Tankentai VX version.
 
@@ -49,12 +49,66 @@ And here are spriteset for Eric. (Don't get bothered by the battler graphics. It
 Same goes to other actors. The battler name should follow the actor name ended with number. 
 
 ## 3. Default Sequences
+### Default key Sequence
+
 After imported the battler graphics, the last part is to define the default action sequence. They are idle, hurt, evade, and such. Look at [Config - 2](https://github.com/theoallen/TSBS/blob/master/Config%202%20-%20Sequence%20(English).rb) at the second part. There are default sequences. 
 
 ![default sequence](https://dl.dropboxusercontent.com/u/41797508/tsbswiki/start07.jpg)
 
-What is that mean? `Default_Idle` store the key sequence for idle animation. So, the default idle animation for all actors by default is the one you just set it up. `Default_Critical` store the key sequence if actor is on critical condition (default value is 25% in [Config - 1](https://github.com/theoallen/TSBS/blob/master/Config%201%20-%20General%20(English).rb)). And for the rest is self explanatory I think. You have to fill all the default sequences except `Default_Intro`. It's optional.
+What is that mean? `Default_Idle` store the "key sequence" for idle animation. So, the default idle animation for all actors by default is the one you just set it up. `Default_Critical` store the key sequence if actor is on critical condition (default value is having 25% of MHP in [Config - 1](https://github.com/theoallen/TSBS/blob/master/Config%201%20-%20General%20(English).rb)). And for the rest is self explanatory I think. You have to fill all the default sequences except `Default_Intro`. It's optional.
 
-....
+### Setting up basic sequence
 
-> Please be patient that this page is Under construction ...
+So, what is the connection between "key sequence" and the animation / action sequence itself? Take a look at [Config - 2](https://github.com/theoallen/TSBS/blob/master/Config%202%20-%20Sequence%20(English).rb), at the bottom.
+
+![Basic Sequence](https://dl.dropboxusercontent.com/u/41797508/tsbswiki/start08.jpg)
+
+There is `AnimLoop = {}`. It store animation sequences and its "key sequence". By default, `Default_Idle` value is "K-idle". But as you can see. There is no "K-idle" sequence key there. So, you're going to make one with my instructions. First, start with the 
+```Ruby
+"K-idle" => [
+[], # <-- initial setup
+],
+```
+
+The initial setup consist 3 options. The first one is looping flag. If you set it to `true`, then the animation gonna be looped. Idle animation is always looping. Then you should set it to `true`. The second one is afterimage flag. If you set it to `true`, then afterimage will be displayed. It's not necessary to turn ON the afterimage effect for idle sequence. So, set it to `false`. The last one is flip flag. Set it to `true` if you want the battler graphic flipped. In idle sequence, it's not required. So, set it to `false` or omit it. Then the initial setup would be like this
+
+```Ruby
+"K-idle" => [
+[true,false,false], # <-- initial setup
+], # <-- don't forget comma!
+```
+Before we going so far, I would like to explain how the battler sprite is handled in TSBS. Take a look at this image below
+
+![Grid index](https://dl.dropboxusercontent.com/u/41797508/tsbswiki/start09.png)
+
+As you can see. There're many numbers. What is that means? It's pose / grid index. TSBS allow you to pick any pose / grid index based on that image. The first index (Zero) comes from top-left. And the last index (11) would be on the bottom-right. If you have different spriteset dimension, the indexes would be different.
+
+Back to the topic. So, how do you gonna make idle sequence? First, look at the image once again. Idle animation poses are `0-1-2-1`. And the image filename is `Eric_1.png`. Then, you gonna tell the script to pick the image `Eric_1.png` and pick index `0-1-2-1` as well. 
+
+The sequence mode / command you have to use is `[:pose,]`. It's a command to change sprite graphic based on the index above. Take a look at [Config - 2](https://github.com/theoallen/TSBS/blob/master/Config%202%20-%20Sequence%20(English).rb). The format is
+```
+[:pose, number, cell, wait, (icon)],
+```
+* Numbers represent filename.
+* Cell represent pose / grid index
+* Wait is a wait duration in frames. By default, 60 frames is equal as 1 second
+* Icon is a icon call. Will be explained in other page
+
+You're going to start an idle animation from index 0 to 2. And you're going to use image name `Eric_1.png`. Then, the setup would be like this
+```Ruby
+"K-idle" => [
+[true,false,false], # <-- initial setup
+[:pose, 1, 0, 10],
+[:pose, 1, 1, 10],
+[:pose, 1, 2, 10],
+[:pose, 1, 1, 10],
+],
+```
+
+Here is the explanation
+
+![Idle pose explanation](https://dl.dropboxusercontent.com/u/41797508/tsbswiki/start10.png)
+
+Once it's done. Then the very basic setup is finished. You could see the your battler is animated in battle test :smile: 
+
+![Battle Preview](https://dl.dropboxusercontent.com/u/41797508/tsbswiki/start11.jpg)
