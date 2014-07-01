@@ -4,4 +4,4 @@ This wiki is mainly aimed to tell you how to use TSBS for your VXA game project.
 Also, since my first language isn't English. I apologize in advance if there's any mistake regarding my grammars. Feel free to contact me on http://www.rpgmakervxace.net
 
 Wiki pages
-1. [Getting Started](https://github.com/theoallen/TSBS/wiki/Getting-Started)
+- [Getting Started](https://github.com/theoallen/TSBS/wiki/Getting-Started)
