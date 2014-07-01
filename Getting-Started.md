@@ -18,18 +18,34 @@ If you plan to use any HUD scripts, I recommend you to put my scripts below the 
 Then the first step has done.
 
 ## 2. Spriteset Rules
-**2.1 Sprite dimension**
+**2.1 Sprite Dimension**
 
 After finish installed my script in script editor. It's not done yet. You need to prepare the spritesets for your actors. First, you need to decide what kind of dimension of spriteset would be. For this tutorial, I took kaduki characterset as the sample. Go to [Config - 1](https://github.com/theoallen/TSBS/blob/master/Config%201%20-%20General%20(English).rb). Look at the MaxRow and MaxCol
 
 ![Sprite Dimension](https://dl.dropboxusercontent.com/u/41797508/tsbswiki/start03.jpg)
 
-What is that mean? It's a sprite dimension / ratio. By inputting MaxRow to 4 and MaxCol 3, then the sprite ratio / dimension must be 3 x 4. Kaduki battler sprite and default sprite for RPG Maker use this. Let me explain to you by image.
+What is that mean? It's a sprite dimension / ratio. By inputting MaxRow to 4 and MaxCol 3, then the sprite ratio / dimension must be 3 x 4. Kaduki battler sprite and default sprite for RPG Maker use this. Let me explain to you by image (P.S : It's Soleil from sample game).
 
 ![Sprite Dimension / Ratio](https://dl.dropboxusercontent.com/u/41797508/tsbswiki/start04.jpg)
+
+Once you decide the the sprite dimension, then the rest of battler image size should follow the rules. My battle system script doesn't allow dynamic spriteset size like Victor did. But instead, I give you a compensation. That's free pose sequence. You will know later.
 
 The spriteset graphics need to be placed inside Graphics/Battler.
 
 ![Battler](https://dl.dropboxusercontent.com/u/41797508/tsbswiki/start02.jpg)
+
+**2.2 Sprite Naming**
+
+Like what I have said in [Instructions](https://github.com/theoallen/TSBS/blob/master/Instructions%20(English).rb). The sprite file name must begin with battler's name (actor / enemy) and ended with number. The format is `actorname_number.png`. For example `Eric_1.png`. The purpose of the number is for pose sequence (explained in other page. P.S: Not created yet). You will understand if you ever use Tankentai VX version.
+
+Let me explain to you by images. This is Eric from database. The actor name is 'Eric' as you have noticed
+
+![Actor database](https://dl.dropboxusercontent.com/u/41797508/tsbswiki/start05.jpg)
+
+And here are spriteset for Eric. (Don't get bothered by the battler graphics. It just sample)
+
+![Eric Battler](https://dl.dropboxusercontent.com/u/41797508/tsbswiki/start06.jpg)
+
+Same goes to other actors. The battler name should follow the actor name ended with number. 
 
 > Please be patient that this page is Under construction ...
