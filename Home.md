@@ -8,3 +8,4 @@ Wiki pages
 - [Getting Started (Indonesian)](https://github.com/theoallen/TSBS/wiki/Getting-Started-(Indonesian))
 - [Getting Started (Portuguese)](https://github.com/theoallen/TSBS/wiki/Getting-Started-(Portuguese))
 - [Make move addons](https://github.com/theoallen/TSBS/wiki/Make-Move-Addons)
+- [Make move addons (Portuguese)](https://github.com/theoallen/TSBS/wiki/Make-Move-Addons-(Portuguese))
