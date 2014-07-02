@@ -119,4 +119,4 @@ module TSBS
 end
 ```
 E está feio! Uma amostra completa desse addon pode ser encontrada aqui.
-[This code](https://github.com/theoallen/TSBS/blob/master/Addons/Kaduki%20Move%20Addon%20(English).rb)
+[aqui](https://github.com/theoallen/TSBS/blob/master/Addons/Kaduki%20Move%20Addon%20(English).rb)
