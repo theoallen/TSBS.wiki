@@ -26,10 +26,25 @@ Almost of all TSBS sequence commands are just "triggers". What is that means? Tr
 The action sequence would be like this : 
 ```Ruby
 [:move_to_target, 50, 0, 15, 0],
-[:wait, 30], # <-- give the time for movement. It could be 15 frames or more (I prefer more)
+[:wait, 30], # <-- give the time for movement. It could be 15 frames or more
 ```
 And the example gif would be like this
 
 ![Move to target](https://dl.dropboxusercontent.com/u/41797508/tsbswiki/sequence01.gif)
 
+Or alternative way, you could set the wait by using `[:pose]`. Let say that the character would like to jump to target. Then you need to change the wait method. Take a look at the battler graphics
+
+![Battler](https://dl.dropboxusercontent.com/u/41797508/tsbswiki/sequence02.png)
+
+For jumping pose, you need to take 5 for half beginning of movement and take 3 for the ending. And then, actor need a "rest" for a while after taking movement. Then the sequence would be like this
+
+```Ruby
+[:move_to_target, 50, 0, 46, 3], # <-- move trigger
+[:pose, 2, 5, 23], # jump pose (half beginning)
+[:pose, 2, 3, 23], # jump pose (half ending)
+[:pose, 2, 1, 45], # "Rest" after perform move
+```
+Example Gif
+
+![Jumping](https://dl.dropboxusercontent.com/u/41797508/tsbswiki/sequence03.gif)
 > This page is underconstruction. Please wait ...
