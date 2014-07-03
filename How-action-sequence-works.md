@@ -65,7 +65,7 @@ The result of that sequence is the skill animation will be played and damage app
 
 ![Damage](https://dl.dropboxusercontent.com/u/41797508/tsbswiki/sequence04.gif)
 
-It would be different if you put additional wait between `[:wait]` and `[:target_damage]` like this
+It would be different if you put additional wait between `[:show_anim]` and `[:target_damage]` like this
 ```Ruby
 [:move_to_target, 50, 0, 46, 3], # <-- move trigger
 [:pose, 2, 5, 23], # jump pose (half beginning)
