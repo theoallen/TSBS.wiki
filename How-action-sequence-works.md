@@ -86,4 +86,8 @@ This is the whole darkness portal animation skill
 
 ![darkness portal](https://dl.dropboxusercontent.com/u/41797508/tsbswiki/sequence06.gif)
 
-> This page is underconstruction. Please wait ...
+The damage will be applied in middle of animation. Like this
+
+![Damage timing](https://dl.dropboxusercontent.com/u/41797508/tsbswiki/sequence07.gif)
+
+Well, that's all of basic understanding of TSBS action sequences guys :smiley: 
