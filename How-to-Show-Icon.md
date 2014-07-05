@@ -52,4 +52,24 @@ This is the brief explanation regarding the rotation. Please take note that rota
 The last parameter is icon index. It's index of icon as you could see in database when you choose icon for skill/weapon/armor/state. You could specify icon you wanna use. But you could also set icon depends on the actor's weapon by inputting `-1`. If you have dual wield character, to show the second weapon, you could use `-2`. If the second weapon isn't present, it will be use the first weapon instead.
 
 ##2. Icon Call
-Before you call icon the icon, you need to understand the basic [triggers and timing](https://github.com/theoallen/TSBS/wiki/How-action-sequence-works#2-triggers-and-timing). 
+Before you call icon the icon, you need to understand the basic [triggers and timing](https://github.com/theoallen/TSBS/wiki/How-action-sequence-works#2-triggers-and-timing). Like any others sequence commands. Showing an icon is just a "triggers". It doesn't really do anything except a trigger. There're two ways to shown an icon. By calling them in using `[:icon]` or put them in `[:pose]`. Let's study my sample swing icon
+```Ruby
+"Swing" => [4,     -5,  -12,   true,   -60,  70,   6,    -1],
+```
+As you notice, it's already been there by default. The icon using bottom-left as center point. It is shown in (-5,-12), above player, and it will rotate from -60 degree until 70 for 6 frames, using weapon icon. You need to make a pose timing to get the right animation.
+
+![Sample Battler](https://dl.dropboxusercontent.com/u/41797508/tsbswiki/icon06.png)
+
+Let's say that you're going to take sequence pose `5 - 4 - 3`. Icon rotation needs 6 frames to complete it task. Then, each pose will be take at least 2 frames. Here is the sample sequence
+```Ruby
+[:pose, 3, 5, 2, "Swing"], # <-- call icon
+[:pose, 3, 4, 2],
+[:pose, 3, 3, 45], # <-- Ending + longer wait
+```
+Example gif : 
+
+![Sample Icon](https://dl.dropboxusercontent.com/u/41797508/tsbswiki/icon07.gif)
+
+Sorry for the crappy quality. I couldn't record it in better FPS. For advance user, you even could make sequence like this. Taken from Soleil's Slicing Wave
+
+![Slicing Waves](https://dl.dropboxusercontent.com/u/41797508/tsbswiki/icon08.gif)
