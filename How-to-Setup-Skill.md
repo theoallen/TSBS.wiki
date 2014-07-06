@@ -1,7 +1,7 @@
 There're many options you could use for skill. Such as setup the sequence, targeting, and add some special flags for skill. This page will tell you what are those options, how it works, and when you have to use it. Well, let's skip to tutorial then.
 
 ##1. Action Sequence
-This feature is obvious since my battle system is for animated sideview battle. You could setup an action sequence for skill. However, before you set it up, you need to understand how it works. I divide the skill sequences in three parts. They're pre-action, main-action, post-action. Example gif
+This feature is obvious since my battle system is for animated sideview battle. You could setup an action sequence for skill. However, before you set it up, you need to understand how it works. I divide the skill sequences in three parts. They're pre-action, main-action, and post-action.
 
 ![Action](https://dl.dropboxusercontent.com/u/41797508/tsbswiki/action2.gif)
 ###1.1 Pre Action (Preparation)
@@ -62,4 +62,29 @@ The example gif would be like this
 ![preaction](https://dl.dropboxusercontent.com/u/41797508/tsbswiki/skill03.gif)
 
 ###1.3 Post Action (Return)
+Like its name. Post action will be executed after main action is done. You don't really need to define the post action for each skill. It's because it's already defined by default in [Config - 2](https://github.com/theoallen/TSBS/blob/master/Config%202%20-%20Sequence%20(English).rb), the second part, default sequence. This line.
+```Ruby
+Default_Return    = "RESET"     # Return sequence key
+```
+Every skill ending sequence will use that key sequence for general. That is why when you make a new skill, it will automatically going back to its original position. Let's study the default return sequence I made.
+```Ruby
+"RESET" => [
+[false,false,false],
+[:visible, true],
+[:unfocus, 30],
+[:icon, "Clear"],
+[:goto_oripost, 17,10],
+[:pose,1,11,17],
+],
+```
+For general post action sequence, I put the `[:visible]` flag to `true` in case if you set `[:visible]` to `false` in main action, it will be switched back to `true`. I also clear the `[:focus]` and the battler icon as well. So, everything will be back to normal. I also put `[:goto_oripost]` to make it jump back to original position.
+
+Note that even if you don't put any `[:goto_oripost]` there, it will still automatically move back to original position. It's not a bug, it's feature. So, the battler won't scattered anywhere.
+
+To make an exclusive post action for skill, simply put this tag
+```
+\return: Sequence_Key
+```
+##2. Special Flag
+
 > This page is underconstruction ....
