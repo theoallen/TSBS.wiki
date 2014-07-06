@@ -9,5 +9,6 @@ Wiki pages
 - [Getting Started (Portuguese)](https://github.com/theoallen/TSBS/wiki/Getting-Started-(Portuguese))
 - [How action sequence works](https://github.com/theoallen/TSBS/wiki/How-action-sequence-works)
 - [How to show icon](https://github.com/theoallen/TSBS/wiki/How-to-Show-Icon)
+- [How to setup skill](https://github.com/theoallen/TSBS/wiki/How-to-Setup-Skill)
 - [Make move addons](https://github.com/theoallen/TSBS/wiki/Make-Move-Addons)
 - [Make move addons (Portuguese)](https://github.com/theoallen/TSBS/wiki/Make-Move-Addons-(Portuguese))
