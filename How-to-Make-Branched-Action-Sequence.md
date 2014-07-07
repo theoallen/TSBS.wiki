@@ -34,7 +34,7 @@ So I made an alternative, you could put a single line action for it. An example 
 ```
 It means that if target is successfully being hit, state 30 will be applied to target.
 
-**3. Replace it with Multiple Line Action**
+**3. Replace it with Multiple Lines Action**
 
 Similar as single line action. But this alternative, you could put many action sequences together. The format is same as how do you set up a new sequence. Without putting any sequence key. Here is the format
 ```Ruby
@@ -60,10 +60,10 @@ Sample usage
 Case type branches allow you to set a multiple branches of action sequences. So, you also may have a multiple condition as well. Let say that if the value of a variable is 1 will use action A. It will be different it you have the different value such as 2,3,4, or 5. Yes, multiple branches at once. The command format would be like this.
 ```Ruby
 [:case, {
-"Condition1" => Action1
-"Condition2" => Action2
-"Condition3" => Action3
-"Condition4" => Action4
+  "Condition1" => Action1
+  "Condition2" => Action2
+  "Condition3" => Action3
+  "Condition4" => Action4
 }],
 ```
 Replace the Action1, Action2 with other thing. It's same as how do you set up the "if else" conditional branches. Yes, three options are avalaibles. Note that higher condition also has higher priority. Let say that `"Condition1"` and `"Condition2"` are both true. It will use the `"Condition1"` because it's higher than `"Condition2"`. Examples
@@ -86,7 +86,7 @@ Replace the Action1, Action2 with other thing. It's same as how do you set up th
   "state?(45)" => [:change_skill, 124], 
 }],
 ```
-**Multiple Line Action**
+**Multiple Lines Action**
 ```Ruby
 [:case, {
   "$game_variables[1] == 1" => [
