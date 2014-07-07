@@ -66,14 +66,14 @@ Case type branches allow you to set a multiple branches of action sequences. So,
 "Condition4" => Action4
 }],
 ```
-Replace the Action1, Action2 with other thing. It's same as how do you set up the "if else" conditional branches. Yes, three options are avalaibles. Note that higher condition also has higher priority. Let say that `"Condition1"` and `"Condition2"` are both true. It will use the `"Condition1"` because it's higher than `"Condition2"`.
+Replace the Action1, Action2 with other thing. It's same as how do you set up the "if else" conditional branches. Yes, three options are avalaibles. Note that higher condition also has higher priority. Let say that `"Condition1"` and `"Condition2"` are both true. It will use the `"Condition1"` because it's higher than `"Condition2"`. Examples
 
-Examples
+**Action Key**
 ```Ruby
 [:case, {
   "weapons[0].nil?" => "Barehand Attack",
-  "weapons[0].nil?" => "Barehand Attack",
-  "weapons[0].nil?" => "Barehand Attack",
+  "weapons[0].id == 1" => "Sword Attack",
+  "weapons[0].id == 2" => "Axe Attack",
 }]
 ```
 **Single Line Action**
@@ -86,4 +86,21 @@ Examples
   "state?(45)" => [:change_skill, 124], 
 }],
 ```
-> This page is under construction
+**Multiple Line Action**
+```Ruby
+[:case, {
+  "$game_variables[1] == 1" => [
+    [:show_anim],
+    [:target_damage],
+    ],
+  "$game_variables[1] == 2" => [
+    [:show_anim],
+    [:target_damage, 1.5],
+    ],
+   "$game_variables[1] == 3" => [
+    [:show_anim],
+    [:target_damage, 2.0],
+    ],
+}],
+```
+Well, that's all folks. Hope it clear enough =D
