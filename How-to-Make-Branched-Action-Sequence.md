@@ -5,12 +5,12 @@ There're two commands avalaible to use. They are :
 1. `[:if, "Script", true, false],`
 2. `[:case, "Script", {}],`
 
-##1. If else branches
+##1. If else type branches
 Similar as RPG Maker eventing. "If else" branches allow you to make two branch. If the condition is true, and if it's false. In TSBS, you could do the same. By using script call, it checks whether it will return true or not. The command format is
 ```Ruby
 [:if, "Script", true, false],
 ```
-You need to replace the "true" with other things. "False" could be omited if not necessary to have alternative move if the condition is false. There're three avalaible options to replace the "true" and "false". 
+You need to replace the "true" with other things. "False" could be omited if not necessary to have alternative move if the condition is false. There're three avalaibles options to replace the "true" and "false". 
 
 **1. Replace it with Action Key**
 
@@ -56,5 +56,34 @@ Sample usage
   ],
 ], 
 ```
-##2. Case branches
+##2. Case type branches
+Case type branches allow you to set a multiple branches of action sequences. So, you also may have a multiple condition as well. Let say that if the value of a variable is 1 will use action A. It will be different it you have the different value such as 2,3,4, or 5. Yes, multiple branches at once. The command format would be like this.
+```Ruby
+[:case, {
+"Condition1" => Action1
+"Condition2" => Action2
+"Condition3" => Action3
+"Condition4" => Action4
+}],
+```
+Replace the Action1, Action2 with other thing. It's same as how do you set up the "if else" conditional branches. Yes, three options are avalaibles. Note that higher condition also has higher priority. Let say that `"Condition1"` and `"Condition2"` are both true. It will use the `"Condition1"` because it's higher than `"Condition2"`.
+
+Examples
+```Ruby
+[:case, {
+  "weapons[0].nil?" => "Barehand Attack",
+  "weapons[0].nil?" => "Barehand Attack",
+  "weapons[0].nil?" => "Barehand Attack",
+}]
+```
+**Single Line Action**
+```Ruby
+[:case, {
+  "enemy_id != 26" => [], # Does nothing
+  "state?(42)" => [:change_skill, 123], 
+  "state?(43)" => [:change_skill, 127], 
+  "state?(44)" => [:change_skill, 125], 
+  "state?(45)" => [:change_skill, 124], 
+}],
+```
 > This page is under construction
