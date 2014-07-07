@@ -3,7 +3,7 @@ This wiki is mainly aimed to tell you how to use TSBS for your VXA game project.
 
 Also, since my first language isn't English. I apologize in advance if there's any mistake regarding my grammars. Feel free to contact me on http://www.rpgmakervxace.net
 
-Wiki pages
+Wiki Tutorial Pages
 - [Getting Started](https://github.com/theoallen/TSBS/wiki/Getting-Started)
 - [Getting Started (Indonesian)](https://github.com/theoallen/TSBS/wiki/Getting-Started-(Indonesian))
 - [Getting Started (Portuguese)](https://github.com/theoallen/TSBS/wiki/Getting-Started-(Portuguese))
@@ -12,3 +12,6 @@ Wiki pages
 - [How to setup skill](https://github.com/theoallen/TSBS/wiki/How-to-Setup-Skill)
 - [Make move addons](https://github.com/theoallen/TSBS/wiki/Make-Move-Addons)
 - [Make move addons (Portuguese)](https://github.com/theoallen/TSBS/wiki/Make-Move-Addons-(Portuguese))
+
+Miscellaneous Pages
+- [Overview, Changelogs, and Notes](https://github.com/theoallen/TSBS/wiki/Overview,-Changelogs-and-Notes)
