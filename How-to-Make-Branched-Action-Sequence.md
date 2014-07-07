@@ -14,7 +14,7 @@ You need to replace the "true" with other things. "False" could be omited if not
 
 **1. Replace it with Action Key**
 
-As you already know, all registered action key have their own String Key. You could call those registered action sequences by putting its key. An example : 
+As you already know, all registered action sequences have their own String/Text Key. You could call those registered action sequences by putting its key. An example : 
 ```Ruby
 [:if, "!state?(16)", "Sol_BlackState", "Sol_BlackRecharge"],
 ```
