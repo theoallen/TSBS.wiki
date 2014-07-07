@@ -1,4 +1,4 @@
-One of the TSBS features which I'm so proud is that you could make branched condition for action sequences. Basically, if you come across a certain condition, you could make a change the battler sequence animation. Let say that if the active battler under influence of a certain state, the action sequence will be different. It will perform damage 3 times instead of one. Or, different weapon will use different action sequence if you going to use a skill. This will come in handy if you want to expand all possibilities and battle system features. 
+One of the TSBS features which I'm so proud is that you could make branched condition for action sequences. If you come across a certain condition, you could make a change the battler sequence animation. Let say that if the active battler under influence of a certain state, the action sequence will be different. It will perform damage 3 times instead of one. Or, different weapon will use different action sequence if you going to use a skill. This will come in handy if you want to expand all possibilities and battle system features. 
 
 There're two commands avalaible to use. They are : 
 
@@ -36,5 +36,25 @@ It means that if target is successfully being hit, state 30 will be applied to t
 
 **3. Replace it with Multiple Line Action**
 
+Similar as single line action. But this alternative, you could put many action sequences together. The format is same as how do you set up a new sequence. Without putting any sequence key. Here is the format
+```Ruby
+[:if, "Condition script call",
+  [
+  [:command, 1, 1],
+  [:command, 1, 1],
+  [:command, 1, 1],
+  ],
+  # Add more
+],
+```
+Sample usage
+```Ruby
+[:if,"target.result.hit?",
+  [ 
+  [:target_slide, -5, 0, 3, 0], 
+  [:slide,-5, 0, 3, 0],
+  ],
+], 
+```
 ##2. Case branches
 > This page is under construction
