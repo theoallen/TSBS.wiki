@@ -66,9 +66,11 @@ To use this tag, simply change the "word" to additional word you want to use. Wh
 Example gif of transformation : 
 
 soon ...
-###8. State Basic Action Modifier
+###8. State Basic Skill Modifier
 Notetags : 
 * `<attack: id>`
 * `<guard: id>`
+
+It's a feature to change basic skills (attack and guard) to other skill ID,
 
 > This page is under construction
