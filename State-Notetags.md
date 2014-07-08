@@ -56,6 +56,16 @@ When a battler is under influence of a certain state, you could change the idle 
 ###7. State Transform
 Notetag : `<transform: word>`
 
+Like its name, you could transform a battler when a battler is under influence of a certain state. However, you need to provide the battler graphics in battler folder as many as battler original graphics. If the avalaible battler graphics are in _1 until _3, you need to provide the transformed graphics as many as it.
+
+To use this tag, simply change the "word" to additional word you want to use. Where the word is an addition of battler name. For example : 
+* Battler name is Eric_1
+* You have a state tagged with <transform: -dragon>
+* Then the new graphic filename must be exist is Eric-dragon_1
+
+Example gif of transformation : 
+
+soon ...
 ###8. State Basic Action Modifier
 Notetags : 
 * `<attack: id>`
