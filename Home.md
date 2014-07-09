@@ -1,5 +1,7 @@
 Welcome to the TSBS wiki!
-This wiki is mainly aimed to tell you how to use TSBS for your VXA game project. At least, I wish to. There're limited pages at this moment due to lack of time. But I'm sure I will update once I get a chance. Stay tune. These avalaible wiki pages may be a **bandwidth killer** since I usualy put animated gifs to make things more clear. If you don't have sufficient internet connection, I suggest you to stay away or find a better connection.
+This wiki is mainly aimed to tell you how to use TSBS for your VXA game project. At least, I wish to. There're limited pages at this moment due to lack of time. But I'm sure I will update once I get a chance. Stay tune. 
+
+These avalaible wiki pages may be a **bandwidth killer** since I usualy put animated gifs to make things more clear. If you don't have sufficient internet connection, I suggest you to stay away or find a better connection.
 
 Also, since my first language isn't English. I apologize in advance if there's any mistake regarding my grammars. Feel free to contact me on http://www.rpgmakervxace.net
 
