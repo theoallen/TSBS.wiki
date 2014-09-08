@@ -11,7 +11,7 @@ Gwa asumsiin kalian bikin project kosong. Masukin script TSBS gw dengan urutan k
 - [Instruction](https://github.com/theoallen/TSBS/blob/master/Instructions%20(Indonesian).rb)
 - [Config 1 - General](https://github.com/theoallen/TSBS/blob/master/Config%201%20-%20General%20(Indonesian).rb)
 - [Config 2 - Sequence](https://github.com/theoallen/TSBS/blob/master/Config%202%20-%20Sequence%20(Indonesian).rb)
-- [Implementation](https://github.com/theoallen/TSBS/blob/master/Implementation %20(Core).rb)
+- [Implementation](https://github.com/theoallen/TSBS/blob/master/Implementation%20(Core).rb)
 - (Optional) Masukin juga [Overview and changelog](https://github.com/theoallen/TSBS/blob/master/Overview%20and%20change%20logs.rb) Ini cuman nerangin overview TSBS doang.
 
 Urutannya jadi kek gini
