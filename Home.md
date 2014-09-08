@@ -14,6 +14,7 @@ Wiki Tutorial Pages
 - [How to make branched action sequence](https://github.com/theoallen/TSBS/wiki/How-to-Make-Branched-Action-Sequence)
 - [How to setup skill](https://github.com/theoallen/TSBS/wiki/How-to-Setup-Skill)
 - [How to show icon](https://github.com/theoallen/TSBS/wiki/How-to-Show-Icon)
+- [Make dynamic action sequence](https://github.com/theoallen/TSBS/wiki/Make-dynamic-action-sequence)
 - [Make move addons](https://github.com/theoallen/TSBS/wiki/Make-Move-Addons)
 - [Make move addons (Portuguese)](https://github.com/theoallen/TSBS/wiki/Make-Move-Addons-(Portuguese))
 - [State Notetags](https://github.com/theoallen/TSBS/wiki/State-Notetags)
