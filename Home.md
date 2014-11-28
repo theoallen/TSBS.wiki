@@ -11,6 +11,7 @@ Wiki Tutorial Pages
 - [Getting Started (Portuguese)](https://github.com/theoallen/TSBS/wiki/Getting-Started-(Portuguese))
 - [How action sequence works](https://github.com/theoallen/TSBS/wiki/How-action-sequence-works)
 - [How action sequence works (Indonesian)](https://github.com/theoallen/TSBS/wiki/How-action-sequence-works-(Indonesian))
+- [How to make animated enemy](https://github.com/theoallen/TSBS/wiki/How-to-Make-Animated-Enemy)
 - [How to make branched action sequence](https://github.com/theoallen/TSBS/wiki/How-to-Make-Branched-Action-Sequence)
 - [How to setup skill](https://github.com/theoallen/TSBS/wiki/How-to-Setup-Skill)
 - [How to show icon](https://github.com/theoallen/TSBS/wiki/How-to-Show-Icon)
