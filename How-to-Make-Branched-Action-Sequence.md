@@ -3,7 +3,7 @@ One of the TSBS features which I'm so proud is that you could make branched cond
 There're two commands avalaible to use. They are : 
 
 1. `[:if, "Script", true, false],`
-2. `[:case, "Script", {}],`
+2. `[:case, {}],`
 
 ##1. If else type branches
 Similar as RPG Maker eventing. "If else" branches allow you to make two branch. If the condition is true, and if it's false. In TSBS, you could do the same. By using script call, it checks whether it will return true or not. The command format is
