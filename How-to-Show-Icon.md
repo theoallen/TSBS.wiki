@@ -68,8 +68,8 @@ Let's say that you're going to take sequence pose `5 - 4 - 3`. Icon rotation nee
 ```
 Example gif : 
 
-![Sample Icon](blob:https://imgur.com/9c092861-17a4-4610-a60c-513c37a9d830)
+![Sample Icon](http://i.imgur.com/csDMMl6.gif)
 
 Sorry for the crappy quality. I couldn't record it in better FPS. For advance user, you even could make sequence like this. Taken from Soleil's Slicing Wave
 
-![Slicing Waves](blob:https://imgur.com/176bffd9-678d-431a-88b3-1aba6dcc64d5)
+![Slicing Waves](http://i.imgur.com/6Z5T5On.gif)
