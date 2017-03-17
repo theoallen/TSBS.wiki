@@ -7,27 +7,27 @@ The second step is to put this notetag `<sideview: filename>` into enemy notebox
 
 This is how do you put the notetag
 
-![Notetag](https://dl.dropboxusercontent.com/u/41797508/tsbswiki/animenemy01.jpg)
+![Notetag](https://i.imgur.com/C6DYiGv.jpg)
 
 By using that tag, it will use Vernon_1.png, Vernon_2.png, Vernon_3.png
 
-![Battlers](https://dl.dropboxusercontent.com/u/41797508/tsbswiki/animenemy02.jpg)
+![Battlers](https://i.imgur.com/hr4dx1T.jpg)
 
 Why I made the notetag in this way? It's to separate the actual enemy graphics in game and in editor to make it easier. When setup enemy position in Troop database, it will not looks so messed up. Here is the comparison.
 
 I usually found that when setup any sideview batte script, the editor usually looked like this.
 
-![SBS editor](https://dl.dropboxusercontent.com/u/41797508/tsbswiki/animenemy03.jpg)
+![SBS editor](https://i.imgur.com/6gOJq0J.jpg)
 
 It looks awful, I don't like it. By using TSBS, you can set any graphics just to be used in Editor
 
-![SampleGraphic](https://dl.dropboxusercontent.com/u/41797508/tsbswiki/animenemy04.jpg)
+![SampleGraphic](https://i.imgur.com/IulYlQH.jpg)
 
-![Troop Editor](https://dl.dropboxusercontent.com/u/41797508/tsbswiki/animenemy05.jpg)
+![Troop Editor](https://i.imgur.com/T7AfaSB.jpg)
 
 Ok, actually it's done. You can see your enemy animated in battle screen. Cheers!
 
-![Animated Enemy](https://dl.dropboxusercontent.com/u/41797508/tsbswiki/animenemygif01.gif)
+![Animated Enemy](http://i.imgur.com/aDGENCS.gif)
 
 ## 2. Adjusting the Animated Enemy
 After finish the simple step, now it's time to make some adjustment. 
@@ -35,7 +35,7 @@ After finish the simple step, now it's time to make some adjustment.
 ### Flip Graphic
 If your animated enemy graphics are facing left by default, you can flip the battle by put `<flip>` in enemy notebox. It will cause the graphic to be flipped.
 
-![fliptag](https://dl.dropboxusercontent.com/u/41797508/tsbswiki/animenemy06.jpg) → ![Flipped](https://dl.dropboxusercontent.com/u/41797508/tsbswiki/animenemy07.jpg)
+![fliptag](https://i.imgur.com/EIbADl2.jpg) → ![Flipped](https://i.imgur.com/D2Fkyie.jpg)
 
 ### Default Moves
 By default, enemy animations used same animation as the actors. Both used [Default Sequences](https://github.com/theoallen/TSBS/wiki/Getting-Started#3-default-sequences) in the [config - 2](https://github.com/theoallen/TSBS/blob/master/Config%202%20-%20Sequence%20(English).rb). That is why when you simply put the notetag `<sideview: filename>` it will works without any extra setup. However, you may have the idea how can you make the animation for enemy different from the actors, right?
@@ -75,6 +75,6 @@ Then, create a new action sequence with "VernonIdle" as the key. Assumed that yo
 ```
 And the idle animation for the enemy will looks different from the actors
 
-![AnimatedEnemy](https://dl.dropboxusercontent.com/u/41797508/tsbswiki/animenemygif02.gif)
+![AnimatedEnemy](http://i.imgur.com/VAg1s1n.gif)
 
 That's all I guess. Cheers!
