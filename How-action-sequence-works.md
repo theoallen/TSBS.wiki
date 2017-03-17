@@ -30,11 +30,11 @@ The action sequence would be like this :
 ```
 And the example gif would be like this
 
-![Move to target](https://dl.dropboxusercontent.com/u/41797508/tsbswiki/sequence01.gif)
+![Move to target](http://i.imgur.com/dWgmMkq.gif)
 
 Or alternative way, you could set the wait by using `[:pose]`. Let say that the character would like to jump to target. Then you need to change the wait method. Take a look at the battler graphics
 
-![Battler](https://dl.dropboxusercontent.com/u/41797508/tsbswiki/sequence02.png)
+![Battler](https://i.imgur.com/uI6XwDf.png)
 
 For jumping pose, you need to take 5 for half beginning of movement and take 3 for the ending. And then, actor need a "rest" for a while after taking movement. Then the sequence would be like this
 
@@ -46,7 +46,7 @@ For jumping pose, you need to take 5 for half beginning of movement and take 3 f
 ```
 Example Gif
 
-![Jumping](https://dl.dropboxusercontent.com/u/41797508/tsbswiki/sequence03.gif)
+![Jumping](http://i.imgur.com/nWtwOq9.gif)
 
 Take note that "move trigger" need 46 frames to complete its task. So I put 23 x 2 frames wait using `[:pose]` command. The first 23 frames I used 5th grid / pose index. And the last one I used 3rd index. The total frame wait is equal as 46. But that isn't enough. I put additional wait so that the sequence isn't look so fast. I made the actor "rest for a while" by adding `[:pose, 2, 1, 45],`. As you can see, the actor stand by for a moment after it moved. So, the total wait frame would be 46 + 45 = 81 frames
 
@@ -63,7 +63,7 @@ Same goes to damage apply and animation. You could apply damage and play animati
 ```
 The result of that sequence is the skill animation will be played and damage applied at the same time. Example gif
 
-![Damage](https://dl.dropboxusercontent.com/u/41797508/tsbswiki/sequence04.gif)
+![Damage](http://i.imgur.com/YYbNHCC.gif)
 
 It would be different if you put additional wait between `[:show_anim]` and `[:target_damage]` like this
 ```Ruby
@@ -78,16 +78,16 @@ It would be different if you put additional wait between `[:show_anim]` and `[:t
 ```
 The example gif for the result.
 
-![Damage](https://dl.dropboxusercontent.com/u/41797508/tsbswiki/sequence05.gif)
+![Damage](http://i.imgur.com/af0Qe5C.gif)
 
 Notice the difference? Yeah, the damage apply will be execute after animation. It's because I put `[:wait, 30]` before the `[:target_damage]`. If you creative enough, you could make a right timming based on the animation. So before the animation ends, call the `[:target_damage]`. Let me take a sample from the sample game (ED: Skyward Temple)
 
 This is the whole darkness portal animation skill
 
-![darkness portal](https://dl.dropboxusercontent.com/u/41797508/tsbswiki/sequence06.gif)
+![darkness portal](http://i.imgur.com/pw2dIy9.gif)
 
 The damage will be applied in middle of animation. Like this
 
-![Damage timing](https://dl.dropboxusercontent.com/u/41797508/tsbswiki/sequence07.gif)
+![Damage timing](http://i.imgur.com/pJMko0b.gif)
 
 Well, that's all of basic understanding of TSBS action sequences guys :smiley: 
