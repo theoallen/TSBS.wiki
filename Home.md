@@ -3,7 +3,7 @@ This wiki is mainly aimed to tell you how to use TSBS for your VXA game project.
 
 These available wiki pages may be a **bandwidth killer** since I usual put animated gifs to make things more clear. If you don't have sufficient internet connection, I suggest you to stay away or find a better connection.
 
-Also, since my first language isn't English. I apologize in advance if there's any mistake regarding my grammars. Feel free to contact me on http://www.rpgmakervxace.net
+Also, since my first language isn't English. I apologize in advance if there's any mistake regarding my grammars.
 
 Wiki Tutorial Pages
 - [Getting Started](https://github.com/theoallen/TSBS/wiki/Getting-Started)
@@ -20,5 +20,10 @@ Wiki Tutorial Pages
 - [Make move addons (Portuguese)](https://github.com/theoallen/TSBS/wiki/Make-Move-Addons-(Portuguese))
 - [State Notetags](https://github.com/theoallen/TSBS/wiki/State-Notetags)
 
-Miscellaneous Pages
-- [Overview, Changelogs, and Notes](https://github.com/theoallen/TSBS/wiki/Overview,-Changelogs-and-Notes)
+P.S: I may not be active in RPG Maker Forums. But I still provide supports for my battle system script.
+
+You can contact me either on : 
+
+* [My Youtube channel](https://www.youtube.com/watch?v=72mm6jxxtR0)
+* [Facebook Page](https://www.facebook.com/theolized/)
+* [DM me @ Twitter](https://twitter.com/theolized) (This is my gaming account tho, but you still can contact me)
