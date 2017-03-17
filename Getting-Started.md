@@ -16,7 +16,7 @@ I assumed that you create blank project. Then put my TSBS script in these order.
 
 The order would be like this 
 
-![TSBS order](https://dl.dropboxusercontent.com/u/41797508/tsbswiki/start01.jpg)
+![TSBS order](https://i.imgur.com/XXpxc2c.jpg)
 
 If you plan to use any HUD scripts, I recommend you to put my scripts below the HUD.
 
@@ -27,17 +27,17 @@ Then the first step has done.
 
 After finish installed my script in script editor. It's not done yet. You need to prepare the spritesets for your actors. First, you need to decide what kind of dimension of spriteset would be. For this tutorial, I took kaduki characterset as the sample. Go to [Config - 1](https://github.com/theoallen/TSBS/blob/master/Config%201%20-%20General%20(English).rb). Look at the MaxRow and MaxCol
 
-![Sprite Dimension](https://dl.dropboxusercontent.com/u/41797508/tsbswiki/start03.jpg)
+![Sprite Dimension](https://i.imgur.com/nS62E2f.jpg)
 
 What is that mean? It's a sprite dimension / ratio. By inputting MaxRow to 4 and MaxCol 3, then the sprite ratio / dimension must be 3 x 4. Kaduki battler sprite and default sprite for RPG Maker use this. Let me explain to you by image (P.S : It's Soleil from sample game).
 
-![Sprite Dimension / Ratio](https://dl.dropboxusercontent.com/u/41797508/tsbswiki/start04.jpg)
+![Sprite Dimension / Ratio](https://i.imgur.com/8xJRdfZ.jpg)
 
 Once you decide the the sprite dimension, then the rest of battler image size should follow the rules. My battle system script doesn't allow dynamic spriteset size like Victor did. But instead, I give you a compensation. That's free pose sequence. You will know later.
 
 The spriteset graphics need to be placed inside Graphics/Battler.
 
-![Battler](https://dl.dropboxusercontent.com/u/41797508/tsbswiki/start02.jpg)
+![Battler](https://i.imgur.com/RtHrOjR.jpg)
 
 ### 2.2 Sprite Naming
 
@@ -45,11 +45,11 @@ Like what I have said in [Instructions](https://github.com/theoallen/TSBS/blob/m
 
 Let me explain to you by images. This is Eric from database. The actor name is 'Eric' as you have noticed
 
-![Actor database](https://dl.dropboxusercontent.com/u/41797508/tsbswiki/start05.jpg)
+![Actor database](https://i.imgur.com/iCTX0rG.jpg)
 
 And here are spriteset for Eric. (Don't get bothered by the battler graphics. It just sample)
 
-![Eric Battler](https://dl.dropboxusercontent.com/u/41797508/tsbswiki/start06.jpg)
+![Eric Battler](https://i.imgur.com/3WLrAAq.jpg)
 
 Same goes to other actors. The battler name should follow the actor name ended with number. 
 
@@ -58,7 +58,7 @@ Same goes to other actors. The battler name should follow the actor name ended w
 
 After imported the battler graphics, the last part is to define the default action sequence. They are idle, hurt, evade, and such. Look at [Config - 2](https://github.com/theoallen/TSBS/blob/master/Config%202%20-%20Sequence%20(English).rb) at the second part. There are default sequences. 
 
-![default sequence](https://dl.dropboxusercontent.com/u/41797508/tsbswiki/start07.jpg)
+![default sequence](https://i.imgur.com/Leil601.jpg)
 
 What is that mean? `Default_Idle` store the "key sequence" for idle animation. So, the default idle animation for all actors by default is the one you just set it up. `Default_Critical` store the key sequence if actor is on critical condition (default value is having 25% of MHP in [Config - 1](https://github.com/theoallen/TSBS/blob/master/Config%201%20-%20General%20(English).rb)). And for the rest is self explanatory I think. You have to fill all the default sequences except `Default_Intro`. It's optional.
 
@@ -66,7 +66,7 @@ What is that mean? `Default_Idle` store the "key sequence" for idle animation. S
 
 So, what is the connection between "key sequence" and the animation / action sequence itself? Take a look at [Config - 2](https://github.com/theoallen/TSBS/blob/master/Config%202%20-%20Sequence%20(English).rb), at the bottom.
 
-![Basic Sequence](https://dl.dropboxusercontent.com/u/41797508/tsbswiki/start08.jpg)
+![Basic Sequence](https://i.imgur.com/Q1WVvhJ.jpg)
 
 There is `AnimLoop = {}`. It store animation sequences and its "key sequence". By default, `Default_Idle` value is "K-idle". But as you can see. There is no "K-idle" sequence key there. So, you're going to make one with my instructions. First, start with the 
 ```Ruby
@@ -84,7 +84,7 @@ The initial setup consist 3 options. The first one is looping flag. If you set i
 ```
 Before we going so far, I would like to explain how the battler sprite is handled in TSBS. Take a look at this image below
 
-![Grid index](https://dl.dropboxusercontent.com/u/41797508/tsbswiki/start09.png)
+![Grid index](https://i.imgur.com/ruwEbuG.png)
 
 As you can see. There're many numbers. What is that means? It's pose / grid index. TSBS allow you to pick any pose / grid index based on that image. The first index (Zero) comes from top-left. And the last index (11) would be on the bottom-right. If you have different spriteset dimension, the indexes would be different.
 
@@ -112,10 +112,10 @@ You're going to start an idle animation from index 0 to 2. And you're going to u
 
 Here is the explanation
 
-![Idle pose explanation](https://dl.dropboxusercontent.com/u/41797508/tsbswiki/start10.png)
+![Idle pose explanation](https://i.imgur.com/d4cbRHi.png)
 
 Once it's done. Then the very basic setup is finished. You could see the your battler is animated in battle test :smile: 
 
-![Battle Preview](https://dl.dropboxusercontent.com/u/41797508/tesgif.gif)
+![Battle Preview](http://i.imgur.com/3sbh3xS.gif)
 
 Sorry for the frameskip. I just recorded the gif in wrong way. And I'm too lazy to fix the frame xD
