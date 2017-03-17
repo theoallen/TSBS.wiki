@@ -1,7 +1,6 @@
 This page will tell you about state usage in TSBS. I made some exclusive usage of state in TSBS. Some of these features were inspired from [Eremidia: Dungeon!](http://rpgmaker.net/games/5252/). I adopt some of its game features. Yes, some of these are copycat features. Actually, these informations are already listed in [instructions](https://github.com/theoallen/TSBS/blob/master/Instructions%20(English).rb). I just want to make things more clear. Let's skip to the tutorial then.
 
-###1. State Tone and Color
-
+### 1. State Tone and Color
 Notetags : 
 * For tone `<tone: R,G,B,Gray>`
 * For color `<color: R,G,B,Alpha>`
@@ -19,7 +18,7 @@ Example screenshots :
 ![Tone](https://i.imgur.com/JTAOCU7.png) Dark tone
 
 ![Color](https://i.imgur.com/62zxzO4.png) Green color ...
-###2. State Animation
+### 2. State Animation
 Notetag : `<animation: id>`
 
 State animation is an animation that will be played in loop when a battler is under influence of a certain state. If multiple states are stacked, it will use the highest priority of the states. To use this tag, simply put the tag in state notebox and replace the `id` to animation ID you want to use.
@@ -29,7 +28,7 @@ Example gif :
 ![Anim State](http://i.imgur.com/mVDMB17.gif)
 
 P.S: Sorry for the weird idle animation. I cut the gif animation so it doesn't take much size
-###3. Animation Guard
+### 3. Animation Guard
 Notetag : `<anim guard: id>`
 
 Animation guard is an animation that will be played when a battler is being attacked. By default, it's triggered by `[:show_anim]` in action sequence and replace the animation id. But it will also can be trigger by `[:target_damage]` if you set the skill as parallel animation (See [parallel animation](https://github.com/theoallen/TSBS/wiki/How-to-Setup-Skill#25-parallel-animation) for futher information). If multiple states are stacked, it will use the highest priority state to display animation guard. To use this tag, simply put the tag in state notebox and replace the `id` to animation ID you want to use.
@@ -37,7 +36,7 @@ Animation guard is an animation that will be played when a battler is being atta
 Example gif : 
 
 ![Anim Guard](http://i.imgur.com/QyaBrJJ.gif)
-###4. Skill Guard
+### 4. Skill Guard
 Notetag : `<skill guard: id>`
 
 Skill guard is a skill that will be applied to attacker if a battler is being attacked. It's usually used together with Animation Guard at the same time. If multiple states are stacked, all skill guards will be applied to attacker. Skill guard can be ignored by inputting ignore guard notetag in skill notebox. (See [special skill tags](https://github.com/theoallen/TSBS/wiki/How-to-Setup-Skill#27-special-skill-tags) for futher information). To use this tag, simply put the tag in state notebox and replace the `id` to skill ID you want to use
@@ -45,7 +44,7 @@ Skill guard is a skill that will be applied to attacker if a battler is being at
 Example gif : 
 
 ![Skill guard](http://i.imgur.com/2EVtXXL.gif)
-###5. State Opacity
+### 5. State Opacity
 Notetag : `<opacity: value>`
 
 You could make a battler is being semi transparent by inputting this tag. Say that you have a lightform and the battler couldn't be touched or damaged. And you want to make the battler semi transparent. Here is the solution. To use this tag, simply change the `value` to other number around 0 ~ 255.
@@ -53,7 +52,7 @@ You could make a battler is being semi transparent by inputting this tag. Say th
 Example gif : 
 
 ![Transparent](http://i.imgur.com/NeeLzCo.gif)
-###6. State Sequence
+### 6. State Sequence
 Notetag : `\sequence : SequenceKey`
 
 When a battler is under influence of a certain state, you could change the idle sequence by simply inputing this tag. To use this tag, simply change the `SequenceKey` to any action key which already registered in action sequences hash list (in [config - 2](https://github.com/theoallen/TSBS/blob/master/Config%202%20-%20Sequence%20(English).rb) or your [move addons](https://github.com/theoallen/TSBS/wiki/Make-Move-Addons)).
@@ -61,7 +60,7 @@ When a battler is under influence of a certain state, you could change the idle 
 Example gif :
 
 ![State Sequence](http://i.imgur.com/E4wdYn7.gif)
-###7. State Transform
+### 7. State Transform
 Notetag : `<transform: word>`
 
 Like its name, you could transform a battler when a battler is under influence of a certain state. However, you need to provide the battler graphics in battler folder as many as battler original graphics. If the avalaible battler graphics are in _1 until _3, you need to provide the transformed graphics as many as it.
@@ -80,7 +79,7 @@ Example graphics filename
 ![Transform](https://i.imgur.com/smwvjOJ.png)
 
 P.S: For flashing effect, I use animation in database. It's not default built-in TSBS function
-###8. State Basic Skill Modifier
+### 8. State Basic Skill Modifier
 Notetags : 
 * `<attack: id>`
 * `<guard: id>`
