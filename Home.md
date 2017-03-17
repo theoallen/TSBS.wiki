@@ -24,3 +24,4 @@ You can contact me either on :
 * [My Youtube channel](https://www.youtube.com/watch?v=72mm6jxxtR0)
 * [Facebook Page](https://www.facebook.com/theolized/)
 * [DM me @ Twitter](https://twitter.com/theolized) (This is my gaming account tho, but you still can contact me)
+* Discord server. Add me Theo#3034
