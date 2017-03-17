@@ -15,9 +15,9 @@ Examples :
 
 Example screenshots : 
 
-![Tone](https://dl.dropboxusercontent.com/u/41797508/tsbswiki/state01.png) Dark tone
+![Tone](https://i.imgur.com/JTAOCU7.png) Dark tone
 
-![Color](https://dl.dropboxusercontent.com/u/41797508/tsbswiki/state02.png) Green color ...
+![Color](https://i.imgur.com/62zxzO4.png) Green color ...
 ###2. State Animation
 Notetag : `<animation: id>`
 
@@ -25,7 +25,7 @@ State animation is an animation that will be played in loop when a battler is un
 
 Example gif : 
 
-![Anim State](https://dl.dropboxusercontent.com/u/41797508/tsbswiki/state03.gif)
+![Anim State](http://i.imgur.com/mVDMB17.gif)
 
 P.S: Sorry for the weird idle animation. I cut the gif animation so it doesn't take much size
 ###3. Animation Guard
@@ -35,7 +35,7 @@ Animation guard is an animation that will be played when a battler is being atta
 
 Example gif : 
 
-![Anim Guard](https://dl.dropboxusercontent.com/u/41797508/tsbswiki/state04.gif)
+![Anim Guard](http://i.imgur.com/QyaBrJJ.gif)
 ###4. Skill Guard
 Notetag : `<skill guard: id>`
 
@@ -43,7 +43,7 @@ Skill guard is a skill that will be applied to attacker if a battler is being at
 
 Example gif : 
 
-![Skill guard](https://dl.dropboxusercontent.com/u/41797508/tsbswiki/state05.gif)
+![Skill guard](http://i.imgur.com/2EVtXXL.gif)
 ###5. State Opacity
 Notetag : `<opacity: value>`
 
@@ -51,7 +51,7 @@ You could make a battler is being semi transparent by inputting this tag. Say th
 
 Example gif : 
 
-![Transparent](https://dl.dropboxusercontent.com/u/41797508/tsbswiki/state06.gif)
+![Transparent](http://i.imgur.com/NeeLzCo.gif)
 ###6. State Sequence
 Notetag : `\sequence : SequenceKey`
 
@@ -59,7 +59,7 @@ When a battler is under influence of a certain state, you could change the idle 
 
 Example gif :
 
-![State Sequence](https://dl.dropboxusercontent.com/u/41797508/tsbswiki/state07.gif)
+![State Sequence](http://i.imgur.com/E4wdYn7.gif)
 ###7. State Transform
 Notetag : `<transform: word>`
 
@@ -72,11 +72,11 @@ To use this tag, simply change the "word" to additional word you want to use. Wh
 
 Example gif of transformation : 
 
-![Transform](https://dl.dropboxusercontent.com/u/41797508/tsbswiki/state08.gif)
+![Transform](http://i.imgur.com/nEfPAam.gif)
 
 Example graphics filename
 
-![Transform](https://dl.dropboxusercontent.com/u/41797508/tsbswiki/state09.png)
+![Transform](https://i.imgur.com/smwvjOJ.png)
 
 P.S: For flashing effect, I use animation in database. It's not default built-in TSBS function
 ###8. State Basic Skill Modifier
