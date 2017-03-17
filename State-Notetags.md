@@ -1,6 +1,7 @@
 This page will tell you about state usage in TSBS. I made some exclusive usage of state in TSBS. Some of these features were inspired from [Eremidia: Dungeon!](http://rpgmaker.net/games/5252/). I adopt some of its game features. Yes, some of these are copycat features. Actually, these informations are already listed in [instructions](https://github.com/theoallen/TSBS/blob/master/Instructions%20(English).rb). I just want to make things more clear. Let's skip to the tutorial then.
 
 ###1. State Tone and Color
+
 Notetags : 
 * For tone `<tone: R,G,B,Gray>`
 * For color `<color: R,G,B,Alpha>`
