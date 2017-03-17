@@ -2,18 +2,18 @@ Move addons is a trick to split movement sequences in different script slot. The
 
 Here is the sample move addons taken from the sample game (ED: Skyward Temple)
 
-![move addons](https://dl.dropboxusercontent.com/u/41797508/tsbswiki/movadd01.jpg)
+![move addons](https://i.imgur.com/Yqbwikw.jpg)
 
 So, how do you gonna do it? Ok so, here are the steps. 
 
-###1. Make a new slot
+### 1. Make a new slot
 I assumed that you create a blank project and already know what is the relation between "key sequence" and "action sequence" which explained in [Getting Started](https://github.com/theoallen/TSBS/wiki/Getting-Started#32-setting-up-basic-sequence). The first step is to make a new slot **below all TSBS scripts**. Here is the way to do it.
 
-![Insert new slot](https://dl.dropboxusercontent.com/u/41797508/tsbswiki/movadd02.jpg)
+![Insert new slot](https://i.imgur.com/LkVoJTV.jpg)
 
-![Name it](https://dl.dropboxusercontent.com/u/41797508/tsbswiki/movadd03.jpg)
+![Name it](https://i.imgur.com/g0txvmX.jpg)
 
-###2. Starting
+### 2. Starting
 Start to write move addon by write these code in your newly added script slot
 ```Ruby
 module TSBS
@@ -71,7 +71,7 @@ module TSBS
   }
 end
 ```
-###3. Closure
+### 3. Closure
 Once you have done making action sequences. Merge it with the main hash by adding `AnimLoop.merge!(Kaduki_Moves)` at the end of line before `end` keyword.
 ```Ruby
 module TSBS
