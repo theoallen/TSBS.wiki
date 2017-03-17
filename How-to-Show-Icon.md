@@ -10,9 +10,9 @@ As you can see the icon setup format is like this
 "IconKey" => [origin, x, y, z, start, end, duration, index]
 ```
 There're about eight parameters and its "IconKey". Let me explain to you what are these
-###1.1 Icon key
+### 1.1 Icon key
 Icon key is a text/string used as key and must be put inside quotation `""`. It's up to you to name your icon setup. But each setup must be unique or it there will be any conflict.
-###1.2 Icon origin.
+### 1.2 Icon origin.
 The first parameter is icon origin. It is a center point of icon. The avalaible options are `0-1-2-3-4`. As you notice in script description, center icon is represented as number. There're : 
 * 0: Center icon
 * 1: Top-left
@@ -26,7 +26,7 @@ This image will explain what I mean
 
 Setup the icon center origin is very important. It's affect rotation center point if you're going to rotate it. Also it's for center point reference for icon positioning related to battler. Explained below.
 
-###1.3 Icon Position (X-Y-Z)
+### 1.3 Icon Position (X-Y-Z)
 The second until the fourth parameters are for icon positioning relative to battler. Before you put any value for X-Y and Z, you have to understand how they works. Let me explain. Here is the battler sprite for actor. And its center point
 
 ![Battler](https://i.imgur.com/KSlsnEB.png)
@@ -41,17 +41,17 @@ This is the example case.
 
 If you going to show icon like that, you have to put X and Y value in minus. Then set Z value to `true`
 
-###1.4 Icon Rotation (start, target, duration)
+### 1.4 Icon Rotation (start, target, duration)
 You could rotate the icon as well. But you have to define the starting angle, target angle and the rotate duration (in frame) as well. The rotate options are handled in fifth until seventh options. Fifth option is for starting angle, sixth is for target angle, and seventh is for duration.
 
 This is the brief explanation regarding the rotation. Please take note that rotation center point is depends on the icon origin that you have set in the first option.
 
 ![Rotation](https://i.imgur.com/Fjy1GZO.png)
 
-###1.5 Icon Index
+### 1.5 Icon Index
 The last parameter is icon index. It's index of icon as you could see in database when you choose icon for skill/weapon/armor/state. You could specify icon you wanna use. But you could also set icon depends on the actor's weapon by inputting `-1`. If you have dual wield character, to show the second weapon, you could use `-2`. If the second weapon isn't present, it will be use the first weapon instead.
 
-##2. Icon Call
+## 2. Icon Call
 Before you call icon the icon, you need to understand the basic [triggers and timing](https://github.com/theoallen/TSBS/wiki/How-action-sequence-works#2-triggers-and-timing). Like any others sequence commands. Showing an icon is just a "triggers". It doesn't really do anything except a trigger. There're two ways to shown an icon. By calling them in using `[:icon]` or put them in `[:pose]`. Let's study my sample swing icon
 ```Ruby
 "Swing" => [4,     -5,  -12,   true,   -60,  70,   6,    -1],
