@@ -1,6 +1,6 @@
 Ok guys, by this page I will tell you how exactly the action sequences in TSBS are executed. It's important because if you understand the basic execution manner of TSBS, you surely could make a good or even awesome action sequences. Here you go!
 
-##1. TSBS Adapt RPG Maker Eventing
+## 1. TSBS Adapt RPG Maker Eventing
 Let me explain the basic idea. If you're eventing master, or at least know how to do event, you should understand quicker. As you know, all event commands will be executed until there's any wait commands. Event commands wait are included in : 
 
 1. Wait command
@@ -20,7 +20,7 @@ Same goes to my TSBS. I adapt how default eventing handles those multitask execu
 
 Wihtout those two commands, all command will be executed at same time. It's up to you actually how do you gonna set them up.
 
-##2. Triggers and Timing
+## 2. Triggers and Timing
 Almost of all TSBS sequence commands are just "triggers". What is that means? Triggers aren't really do anything until you give them a time duration for execution. For example, you want to move your actor to target by using `[:move_to_target, 50, 0, 15, 0]`. It means that you move the actor with additional X coordinate 50 from the target (i.e, if the target coordinate X is 150, your actor will be placed in 200) and the travel duration needs 15 frames to complete its task.
 
 The action sequence would be like this : 
@@ -50,7 +50,7 @@ Example Gif
 
 Take note that "move trigger" need 46 frames to complete its task. So I put 23 x 2 frames wait using `[:pose]` command. The first 23 frames I used 5th grid / pose index. And the last one I used 3rd index. The total frame wait is equal as 46. But that isn't enough. I put additional wait so that the sequence isn't look so fast. I made the actor "rest for a while" by adding `[:pose, 2, 1, 45],`. As you can see, the actor stand by for a moment after it moved. So, the total wait frame would be 46 + 45 = 81 frames
 
-##3. Damage and Animation timing
+## 3. Damage and Animation timing
 Same goes to damage apply and animation. You could apply damage and play animation at the same time. Or, show animation at first, then take damage. Take a look at this sample sequence.
 ```Ruby
 [:move_to_target, 50, 0, 46, 3], # <-- move trigger
